@@ -3,7 +3,7 @@
   "name": "finewillow-site",
   "compatibility_date": "2026-05-01",
   "assets": {
-    "directory": "./",
+    "directory": "./public",
     "not_found_handling": "404-page"
   },
   "observability": {
